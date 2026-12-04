@@ -4,6 +4,9 @@ import { ShieldedImage } from "./ShieldedImage";
 
 export function Hero() {
   const x = socials.find((s) => s.label === "X");
+  // profile.role stays one string (it feeds <title> and JSON-LD); the portrait
+  // caption sets it one role per line.
+  const roles = profile.role.split(", ");
 
   return (
     <section id="top" className="shell">
@@ -56,7 +59,9 @@ export function Hero() {
           </div>
         </div>
 
-        <figure className="shrink-0">
+        {/* The figure is exactly as wide as the photo, so the caption can never
+            overhang it: one role per line, hairline between. */}
+        <figure className="w-32 shrink-0 sm:w-44">
           <ShieldedImage
             src={profile.avatar}
             alt={profile.name}
@@ -66,8 +71,17 @@ export function Hero() {
             wrapperClassName="relative block h-32 w-32 sm:h-44 sm:w-44"
             className="h-full w-full border border-rule bg-paper-raised object-cover"
           />
-          <figcaption className="kicker mt-2.5 text-ink-muted">
-            {profile.role}
+          <figcaption className="mt-1">
+            <ul className="kicker text-[0.6rem] tracking-[0.06em] text-ink-muted sm:text-[0.7rem] sm:tracking-[0.08em]">
+              {roles.map((role) => (
+                <li
+                  key={role}
+                  className="border-b border-rule py-[0.4rem] whitespace-nowrap"
+                >
+                  {role}
+                </li>
+              ))}
+            </ul>
           </figcaption>
         </figure>
       </div>
