@@ -97,6 +97,24 @@ export const projects: Project[] = [
     image: "/projects/approval-2026-09.jpg",
   },
   {
+    name: "Edge City Agent Village",
+    description:
+      "A personal agent for every Edge City resident: it reads the village in the background and surfaces the right people, sessions and moments.",
+    // Run as a business — stack kept proprietary.
+    tags: [],
+    website: "https://agent-ee26.edgecity.live",
+    image: "/projects/agentvillage-2026-12.jpg",
+  },
+  {
+    name: "Contextsling.com",
+    description:
+      "Publish one Markdown document and its context as a single link for people and agents.",
+    // Run as a business — stack kept proprietary.
+    tags: [],
+    website: "https://contextsling.com",
+    image: "/projects/contextsling-2026-12.jpg",
+  },
+  {
     name: "Jobmaxxing.ai",
     description:
       "A job tracking superapp — prospect-to-offer board, AI research briefs, and application drafts.",
@@ -111,7 +129,25 @@ export const projects: Project[] = [
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://zzz.bot",
-    image: "/projects/zzz.jpg",
+    image: "/projects/zzz-2026-12.jpg",
+  },
+  {
+    name: "Slopbot.fyi",
+    description:
+      "AI-writing flags and source checks for Telegram group chats. Different topics, different rules.",
+    // Run as a business — stack kept proprietary.
+    tags: [],
+    website: "https://slopbot.fyi",
+    image: "/projects/slopbot-2026-12.jpg",
+  },
+  {
+    name: "Tokenmaxxing.fyi",
+    description:
+      "One prompt to your coding agent prices your local agent logs at API list rates: what your AI subscription actually delivered.",
+    // Run as a business — stack kept proprietary.
+    tags: [],
+    website: "https://tokenmaxxing.fyi",
+    image: "/projects/tokenmaxxing-2026-12.jpg",
   },
   {
     name: "Yappy.fyi",
