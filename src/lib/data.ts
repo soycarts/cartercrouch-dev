@@ -134,7 +134,7 @@ export const projects: Project[] = [
   {
     name: "Slopbot.fyi",
     description:
-      "AI-writing flags and source checks for Telegram group chats. Different topics, different rules.",
+      "SlopBot supports healthy community norms around AI-generated content, using Pangram to flag AI-generated messages that haven't been disclaimed by their sender.",
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://slopbot.fyi",
