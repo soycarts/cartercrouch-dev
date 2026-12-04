@@ -112,7 +112,7 @@ export const projects: Project[] = [
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://contextsling.com",
-    image: "/projects/contextsling-2026-12.jpg",
+    image: "/projects/contextsling-doc-2026-12.jpg",
   },
   {
     name: "Jobmaxxing.ai",
