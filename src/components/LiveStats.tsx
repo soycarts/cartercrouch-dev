@@ -159,7 +159,7 @@ export async function LiveStats() {
     <section id="live" className="shell scroll-mt-8 border-t border-rule">
       <div className="flex flex-wrap items-center gap-x-7 gap-y-4 py-5">
         <p className="kicker inline-flex shrink-0 items-center gap-2 text-ink">
-          <span className="animate-pulse-dot h-1.5 w-1.5 rounded-full bg-accent" />
+          <span aria-hidden="true" className="animate-pulse-dot text-[0.9rem] leading-none">📡</span>
           Live
         </p>
 

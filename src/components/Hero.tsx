@@ -20,7 +20,7 @@ export function Hero() {
           </p>
 
           <p className="kicker mt-4 inline-flex items-center gap-2.5 text-ink-muted">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span aria-hidden="true" className="text-[0.9rem] leading-none">📍</span>
             {profile.location}
           </p>
 

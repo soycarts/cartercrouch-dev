@@ -8,10 +8,10 @@ export const profile = {
   initials: "CC",
   // Hero avatar — place the image file at public/profile.jpeg.
   avatar: "/profile.jpeg",
-  role: "Analytics Engineer",
+  role: "Agentic Engineer, Founder, Generalist",
   // The one-liner under the hero heading (also used for social share cards).
-  tagline: "Analytics engineer building AI agent systems.",
-  location: "Los Angeles / London",
+  tagline: "Agentic engineer, founder and generalist building AI agent systems.",
+  location: "San Francisco / London",
   // Shown as a static tile in the live stats strip (no public API for this).
   instagramViews: "10M+",
   // Shown in the About section.

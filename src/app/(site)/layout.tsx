@@ -4,7 +4,7 @@ import { Masthead } from "@/components/Masthead";
 
 const title = `${profile.name} — ${profile.role}`;
 const description =
-  "Carter Crouch is an analytics engineer building AI agent systems. Based in Los Angeles and London.";
+  "Carter Crouch is an agentic engineer, founder and generalist building AI agent systems. Based in San Francisco and London.";
 
 export const metadata: Metadata = {
   title,
