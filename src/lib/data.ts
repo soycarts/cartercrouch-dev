@@ -99,7 +99,7 @@ export const projects: Project[] = [
   {
     name: "Edge City Agent Village",
     description:
-      "A personal agent for every Edge City resident: it reads the village in the background and surfaces the right people, sessions and moments.",
+      "Agent Village is a multiplayer agent harness deployed in real world long-horizon environments, empowering communities to enhance connection, coordination, and governance.",
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://agent-ee26.edgecity.live",
@@ -108,7 +108,7 @@ export const projects: Project[] = [
   {
     name: "Contextsling.com",
     description:
-      "Publish one Markdown document and its context as a single link for people and agents.",
+      "An agent-first solution to sharing context between people and agents, including autonomous software factory tracking and sharing.",
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://contextsling.com",
