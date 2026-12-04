@@ -99,7 +99,7 @@ export const projects: Project[] = [
   {
     name: "Edge City Agent Village",
     description:
-      "Agent Village is a multiplayer agent harness deployed in real world long-horizon environments, empowering communities to enhance connection, coordination, and governance.",
+      "A multiplayer agent harness deployed in real world long-horizon environments, empowering communities to enhance connection, coordination, and governance.",
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://agent-ee26.edgecity.live",
@@ -143,7 +143,7 @@ export const projects: Project[] = [
   {
     name: "Tokenmaxxing.fyi",
     description:
-      "One prompt to your coding agent prices your local agent logs at API list rates: what your AI subscription actually delivered.",
+      "Track subscription plan usage vs. API rates to understand subscription value.",
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://tokenmaxxing.fyi",
