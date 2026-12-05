@@ -102,7 +102,7 @@ export const projects: Project[] = [
       "A multiplayer agent harness deployed in real world long-horizon environments, empowering communities to enhance connection, coordination, and governance.",
     // Run as a business — stack kept proprietary.
     tags: [],
-    website: "https://agent-ee26.edgecity.live",
+    website: "https://agents.edgecity.live/",
     image: "/projects/agentvillage-2026-12.jpg",
   },
   {
