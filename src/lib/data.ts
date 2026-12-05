@@ -103,7 +103,7 @@ export const projects: Project[] = [
     // Run as a business — stack kept proprietary.
     tags: [],
     website: "https://agents.edgecity.live/",
-    image: "/projects/agentvillage-2026-12.jpg",
+    image: "/projects/agentvillage-v2-2026-12.jpg",
   },
   {
     name: "Contextsling.com",
