@@ -1,15 +1,12 @@
-import { projects } from "@/lib/data";
+import { projects, type Project } from "@/lib/data";
 import { ShieldedImage } from "./ShieldedImage";
 import { Section } from "./Section";
 
-export function Projects() {
+const GRID = "grid gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-3";
+
+function ProjectCard({ p }: { p: Project }) {
   return (
-    // Breaks out of the label rail so the grid gets the full measure — this
-    // list is meant to be scanned, and it grows as projects are added.
-    <Section id="projects" eyebrow="Work" wide>
-      <div className="grid gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-3">
-        {projects.map((p) => (
-          <article key={p.name} className="flex flex-col">
+          <article className="flex flex-col">
             {p.image ? (
               <div className="relative aspect-[16/10] border border-rule bg-paper-raised">
                 <ShieldedImage
@@ -72,8 +69,34 @@ export function Projects() {
               )}
             </div>
           </article>
+  );
+}
+
+export function Projects() {
+  const main = projects.filter((p) => !p.more);
+  const more = projects.filter((p) => p.more);
+  return (
+    // Breaks out of the label rail so the grid gets the full measure — this
+    // list is meant to be scanned, and it grows as projects are added.
+    <Section id="projects" eyebrow="Work" wide>
+      <div className={GRID}>
+        {main.map((p) => (
+          <ProjectCard key={p.name} p={p} />
         ))}
       </div>
+      {more.length > 0 && (
+        <details className="group mt-10">
+          <summary className="link-mono link-mono--down inline-block cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+            <span className="group-open:hidden">More</span>
+            <span className="hidden group-open:inline">Less</span>
+          </summary>
+          <div className={`${GRID} mt-10`}>
+            {more.map((p) => (
+              <ProjectCard key={p.name} p={p} />
+            ))}
+          </div>
+        </details>
+      )}
     </Section>
   );
 }

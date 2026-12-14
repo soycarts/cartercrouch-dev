@@ -74,6 +74,8 @@ export type Project = {
   award?: string;
   // Screenshot shown alongside the entry (place files in public/projects).
   image?: string;
+  // Folded behind the "More" control under the main grid.
+  more?: boolean;
 };
 
 export const projects: Project[] = [
@@ -141,6 +143,14 @@ export const projects: Project[] = [
     image: "/projects/slopbot-2026-12.jpg",
   },
   {
+    name: "Handoverism.ai",
+    description:
+      "Raising handoverism awareness.",
+    tags: [],
+    website: "https://handoverism.ai",
+    image: "/projects/handoverism-2026-12.jpg",
+  },
+  {
     name: "Tokenmaxxing.fyi",
     description:
       "Track subscription plan usage vs. API rates to understand subscription value.",
@@ -184,6 +194,7 @@ export const projects: Project[] = [
     tags: ["Python", "DuckDB", "Supabase", "dbt", "Modal", "Claude", "Next.js"],
     github: "https://github.com/soycarts/zapflex",
     image: "/projects/zapflex.jpg",
+    more: true,
   },
   {
     name: "Swarmtip",
@@ -192,6 +203,7 @@ export const projects: Project[] = [
     tags: ["Python", "ClickHouse", "Gemini", "Tavily", "Prometheux", "FastAPI"],
     github: "https://github.com/soycarts/swarmtip",
     image: "/projects/swarmtip.jpg",
+    more: true,
   },
 ];
 
